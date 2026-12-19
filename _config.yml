@@ -13,6 +13,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-redirect-from   # 통합된 중복 글의 옛 주소 → 대표 글로 이동
 
 # 애드센스 설정 (구글 애드센스 승인 후 입력)
 adsense:
@@ -38,3 +39,12 @@ defaults:
       type: posts
     values:
       layout: post
+  # 검색엔진 소유확인 파일은 sitemap에서 제외 (글이 아님)
+  - scope:
+      path: "googleff97d67442d2bb0e.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "naver77bc0b02d9bbad6e818cfed4811f0930.html"
+    values:
+      sitemap: false
